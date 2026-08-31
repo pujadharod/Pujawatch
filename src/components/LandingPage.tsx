@@ -186,85 +186,6 @@ function ServicesSection() {
 }
 
 /* ------------------------------------------------------------------ */
-/*  Pricing                                                            */
-/* ------------------------------------------------------------------ */
-
-const SESSIONS = [
-  {
-    name: "30 Minute Clarity Call",
-    price: "444",
-    desc: "A focused strategy session for clients who want guidance on a specific question, challenge, decision, or goal.",
-  },
-  {
-    name: "60 Minute Power Session",
-    price: "888",
-    desc: <>A deeper strategy session for clients who want time to fully explore their situation, work through multiple factors, and develop a detailed plan of action.</>,
-  },
-];
-
-function PricingSection() {
-  return (
-    <section id="sessions" className="bg-cream py-14 sm:py-28 lg:py-40">
-      <div className="mx-auto max-w-4xl px-6 lg:px-8">
-        {/* Centered header and responsive description */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="mb-10 sm:mb-14 text-center"
-        >
-          <span className="font-accent text-[10px] uppercase tracking-[0.3em] text-warm-gray/50">
-            Tiers
-          </span>
-          <h2 className="mt-3 font-display text-2xl sm:text-4xl font-light leading-[1.06] tracking-[0.03em] text-espresso lg:text-5xl">
-            Choose Your Session
-          </h2>
-          <p className="mx-auto mt-4 max-w-2xl font-body text-sm sm:text-base leading-relaxed text-warm-gray">
-            Both sessions provide the same personalized approach. Choose the amount of time based on how deeply you would like to explore your situation.
-          </p>
-        </motion.div>
-
-        {/* Side-by-side cards with same-size and same-color dollar symbol */}
-        <div className="grid gap-6 lg:grid-cols-2">
-          {SESSIONS.map((s, i) => (
-            <motion.div
-              key={s.name}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className="group flex h-full flex-col justify-between bg-espresso p-5 sm:p-6 md:p-8 transition-shadow duration-300 hover:shadow-[0_0_0_2px_var(--espresso)]"
-            >
-              <div>
-                <h3 className="font-display text-xl sm:text-2xl font-light tracking-[0.03em] text-[#cca049]">
-                  {s.name}
-                </h3>
-                <div className="mt-3 sm:mt-4 flex items-baseline gap-1">
-                  <span className="font-sans text-xl sm:text-2xl font-light text-cream">$</span>
-                  <span className="font-display text-xl sm:text-2xl font-light tracking-[0.02em] text-cream">
-                    {s.price}
-                  </span>
-                </div>
-                <p className="mt-3 sm:mt-4 font-body text-xs sm:text-sm leading-relaxed text-cream/60">
-                  {s.desc}
-                </p>
-              </div>
-              <MagneticLink
-                href="/book"
-                className="mt-5 sm:mt-6 inline-flex h-11 items-center gap-2 self-start rounded-sm bg-cream px-6 font-label text-[11px] uppercase tracking-[0.14em] text-espresso transition-all duration-300 hover:bg-gold active:translate-y-px active:scale-[0.98]"
-              >
-                Book a Session <span>&rarr;</span>
-              </MagneticLink>
-            </motion.div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* ------------------------------------------------------------------ */
 /*  About Puja + Education (Side-by-side on desktop, vertical stack)   */
 /* ------------------------------------------------------------------ */
 
@@ -473,7 +394,6 @@ export function FooterSection({
                   { label: "About", href: "/#about" },
                   { label: "Process", href: "/#process" },
                   { label: "Services", href: "/#services" },
-                  { label: "Sessions", href: "/#sessions" },
                   { label: "Bio", href: "/#bio" },
                   { label: "Book", href: "/book" },
                 ].map((item) => (
@@ -596,7 +516,6 @@ export function LandingPage() {
       </div>
       <ProcessSection />
       <ServicesSection />
-      <PricingSection />
       <AboutSection />
       <CTASection />
       <FooterSection />

@@ -7,7 +7,7 @@ import { FooterSection } from "@/components/LandingPage";
 
 export default function BookPage() {
   const [name, setName] = useState("");
-  const [session, setSession] = useState("30-Minute Clarity Call ($444)");
+  const [session, setSession] = useState("30-Minute Clarity Call");
   const [times, setTimes] = useState("");
   const [focus, setFocus] = useState("");
   const [notes, setNotes] = useState("");
@@ -98,37 +98,35 @@ Thank you!`;
                 </label>
                 <div className="grid gap-4 sm:grid-cols-2 mt-1">
                   <div
-                    onClick={() => setSession("30-Minute Clarity Call ($444)")}
+                    onClick={() => setSession("30-Minute Clarity Call")}
                     className={`cursor-pointer border p-4 flex flex-col justify-center rounded-sm transition-all duration-300 ${
-                      session === "30-Minute Clarity Call ($444)"
+                      session === "30-Minute Clarity Call"
                         ? "border-[#cca049] bg-cream/5"
                         : "border-cream/10 bg-transparent hover:border-cream/30"
                     }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-display text-sm font-light text-cream">30-Minute Clarity Call</span>
-                      <div className={`h-3 w-3 rounded-full border flex items-center justify-center ${session === "30-Minute Clarity Call ($444)" ? "border-[#cca049]" : "border-cream/30"}`}>
-                        {session === "30-Minute Clarity Call ($444)" && <div className="h-1.5 w-1.5 rounded-full bg-[#cca049]" />}
+                      <div className={`h-3 w-3 rounded-full border flex items-center justify-center ${session === "30-Minute Clarity Call" ? "border-[#cca049]" : "border-cream/30"}`}>
+                        {session === "30-Minute Clarity Call" && <div className="h-1.5 w-1.5 rounded-full bg-[#cca049]" />}
                       </div>
                     </div>
-                    <span className="font-body text-xs text-[#cca049] mt-1">$444</span>
                   </div>
 
                   <div
-                    onClick={() => setSession("60-Minute Power Session ($888)")}
+                    onClick={() => setSession("60-Minute Power Session")}
                     className={`cursor-pointer border p-4 flex flex-col justify-center rounded-sm transition-all duration-300 ${
-                      session === "60-Minute Power Session ($888)"
+                      session === "60-Minute Power Session"
                         ? "border-[#cca049] bg-cream/5"
                         : "border-cream/10 bg-transparent hover:border-cream/30"
                     }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-display text-sm font-light text-cream">60-Minute Power Session</span>
-                      <div className={`h-3 w-3 rounded-full border flex items-center justify-center ${session === "60-Minute Power Session ($888)" ? "border-[#cca049]" : "border-cream/30"}`}>
-                        {session === "60-Minute Power Session ($888)" && <div className="h-1.5 w-1.5 rounded-full bg-[#cca049]" />}
+                      <div className={`h-3 w-3 rounded-full border flex items-center justify-center ${session === "60-Minute Power Session" ? "border-[#cca049]" : "border-cream/30"}`}>
+                        {session === "60-Minute Power Session" && <div className="h-1.5 w-1.5 rounded-full bg-[#cca049]" />}
                       </div>
                     </div>
-                    <span className="font-body text-xs text-[#cca049] mt-1">$888</span>
                   </div>
                 </div>
               </div>
